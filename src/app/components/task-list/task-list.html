@@ -1,0 +1,19 @@
+<div
+  class="task-card"
+  *ngFor="let task of tasks; let i = index">
+
+  <span
+    [class.completed]="task.completed">
+
+    {{ task.title }}
+
+  </span>
+
+  <button
+    (click)="toggleComplete.emit(i)">
+
+    {{ task.completed ? 'Undo' : 'Complete' }}
+
+  </button>
+
+</div>
